@@ -17,6 +17,7 @@
   {{- else }}
   <link rel="icon" href="data:;base64,=">
   {{- end -}}
-  {{- with resources.Get (printf `assets/css/%s.css` $themeColor) | css.Build }}
+  {{- $options := dict "sourceMap" (cond hugo.IsDevelopment "linked" "none") -}}
+  {{- with resources.Get (printf `assets/css/%s.css` $themeColor) | css.Build $options }}
   <link rel="stylesheet" href="{{ .RelPermalink }}">
   {{- end -}}
