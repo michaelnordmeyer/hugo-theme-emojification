@@ -1,7 +1,7 @@
 ---
 title: Choosing and Applying Colors
 date: 2024-01-07 21:00:00 +00:00
-description: Only named colors and hex codes are supported
+description: Only named colors and hex codes are supported.
 categories: ["Manuals"]
 url: manuals/choosing-and-applying-colors
 params:
